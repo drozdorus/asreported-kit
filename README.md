@@ -100,7 +100,7 @@ When a post contains a link to an external source, the digest shows two links: t
 
 ## Remote management via OpenClaw
 
-The bot supports [OpenClaw](https://github.com/openclaw/openclaw) — an AI agent that runs on the server and connects to the same Telegram bot. It lets you adjust the digest through natural language, without touching files manually.
+The bot supports [OpenClaw](https://openclaw.ai) — an AI agent that runs on the server and connects to the same Telegram bot. It lets you adjust the digest through natural language, without touching files manually.
 
 Examples:
 - "filter out more crypto news"
