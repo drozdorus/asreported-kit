@@ -1,0 +1,6 @@
+.env
+*.session
+__pycache__/
+posts.db
+*.pyc
+digest_prompt.md
