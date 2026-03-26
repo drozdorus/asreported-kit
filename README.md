@@ -98,6 +98,26 @@ When a post contains a link to an external source, the digest shows two links: t
 - Ads, minor local news, second-tier officials → filtered out
 - Aggressive aggregation: multiple posts on the same event → one item
 
+## Remote management via OpenClaw
+
+The bot supports [OpenClaw](https://github.com/openclaw/openclaw) — an AI agent that runs on the server and connects to the same Telegram bot. It lets you adjust the digest through natural language, without touching files manually.
+
+Examples:
+- "filter out more crypto news"
+- "add a separate block for AI"
+- "make summaries shorter"
+
+OpenClaw edits `digest_prompt.md` directly and pushes the change to git. The next digest run picks it up automatically.
+
+**Install on the server:**
+
+```bash
+npm i -g openclaw
+openclaw onboard
+```
+
+Connect it to the same `@YourBot` and it will respond to messages alongside the `/status`, `/fetch`, `/digest` commands.
+
 ## fetch.py options
 
 ```bash
