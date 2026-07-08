@@ -2,6 +2,8 @@
 
 AI-powered Telegram news aggregator. Reads channels you follow, filters out noise and manipulative language, and delivers a clean fact-based digest 5 times a day.
 
+Self-hosted, single-user by design — you run it on your own VPS against your own Telegram account and Anthropic API key, and own the data. This is the public, self-hoster-ready kit extracted from a private instance that has been running in daily production use since March 2026.
+
 ## How it works
 
 ```
@@ -24,7 +26,7 @@ Channels are organized via **Telegram folders** on the reader account. Folder na
 **1. Clone and install dependencies**
 
 ```bash
-git clone https://github.com/yourusername/asreported-kit.git
+git clone https://github.com/drozdorus/asreported-kit.git
 cd asreported-kit
 python3 -m venv venv
 source venv/bin/activate
